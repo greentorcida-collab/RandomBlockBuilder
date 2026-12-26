@@ -1,0 +1,15 @@
+{
+  "rbb.title": "Random Block Builder",
+  "rbb.toggle.on": "Pasang Acak: ON",
+  "rbb.toggle.off": "Pasang Acak: OFF",
+  "rbb.clear": "Clear",
+  "rbb.back": "Back",
+  "rbb.status.off": "Nonaktif: pemasangan vanilla",
+  "rbb.status.empty": "Palette kosong: pemasangan vanilla",
+  "rbb.status.active": "Aktif: %s jenis blok",
+  "rbb.status.no_server": "Server tidak memiliki mod ini",
+  "rbb.duplicate": "Blok itu sudah ada di palette",
+  "rbb.unsupported": "Item itu belum didukung",
+  "rbb.full": "Palette penuh: ketuk slot untuk menghapus",
+  "rbb.out_of_blocks": "Random Block Builder: blok palette habis"
+}
