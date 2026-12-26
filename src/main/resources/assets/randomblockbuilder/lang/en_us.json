@@ -1,0 +1,15 @@
+{
+  "rbb.title": "Random Block Builder",
+  "rbb.toggle.on": "Random Placement: ON",
+  "rbb.toggle.off": "Random Placement: OFF",
+  "rbb.clear": "Clear",
+  "rbb.back": "Back",
+  "rbb.status.off": "Off: vanilla placement",
+  "rbb.status.empty": "Palette empty: vanilla placement",
+  "rbb.status.active": "Active: %s block type(s)",
+  "rbb.status.no_server": "Server does not have this mod",
+  "rbb.duplicate": "That block is already in the palette",
+  "rbb.unsupported": "That item is not supported",
+  "rbb.full": "Palette full: tap a slot to remove",
+  "rbb.out_of_blocks": "Random Block Builder: palette blocks ran out"
+}
